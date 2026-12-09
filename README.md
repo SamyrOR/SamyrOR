@@ -72,7 +72,7 @@ or email me [✉️ saamyr@live.com](mailto:saamyr@live.com)
 ### ⚡ Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [Hochgeschwindigkeitsrennfahrer/black-mesa-vr](https://github.com/Hochgeschwindigkeitsrennfahrer/black-mesa-vr)
+1. ⭐ Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
 2. ⭐ Starred [resonanse-cascade/hl-watchface](https://github.com/resonanse-cascade/hl-watchface)
 3. 💪 Opened PR [#6](undefined) in [SamyrOR/personal-website](https://github.com/SamyrOR/personal-website)
 4. 💪 Opened PR [#4](undefined) in [SamyrOR/personal-website](https://github.com/SamyrOR/personal-website)
