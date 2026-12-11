@@ -82,32 +82,57 @@ or email me [✉️ saamyr@live.com](mailto:saamyr@live.com)
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C446%20hrs%2059%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C447%20hrs%2055%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-196%20hrs%2028%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-198%20hrs%2029%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-No Activity Tracked This Week
+Text                     16 mins             ██████████░░░░░░░░░░░░░░░   40.15 % 
+Dart                     12 mins             ████████░░░░░░░░░░░░░░░░░   30.84 % 
+Other                    11 mins             ███████░░░░░░░░░░░░░░░░░░   27.30 % 
+TypeScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Claude Code              27 mins             █████████████████░░░░░░░░   67.28 % 
+VS Code                  12 mins             ████████░░░░░░░░░░░░░░░░░   30.84 % 
+Neovim                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.88 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+meutrabalho-app          17 mins             ███████████░░░░░░░░░░░░░░   42.02 % 
+ana_base                 12 mins             ████████░░░░░░░░░░░░░░░░░   30.84 % 
+timesheets               8 mins              █████░░░░░░░░░░░░░░░░░░░░   21.09 % 
+samyr                    2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.05 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+WSL                      28 mins             █████████████████░░░░░░░░   69.16 % 
+Windows                  12 mins             ████████░░░░░░░░░░░░░░░░░   30.84 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 28 mins (69.16%)
+
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+
+🔤 297,015 Input Tokens, 69,023 Output Tokens
+
+💵 $6.44 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 5 AI Prompts
+
+Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📚 Verbose Prompter — average 2,370 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 10/12/2026 14:57:50 UTC
+ Last Updated on 11/12/2026 15:58:58 UTC
 <!--END_SECTION:waka-->
