@@ -82,57 +82,59 @@ or email me [✉️ saamyr@live.com](mailto:saamyr@live.com)
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C447%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C449%20hrs%2039%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-198%20hrs%2029%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-201%20hrs%202%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Text                     16 mins             ██████████░░░░░░░░░░░░░░░   40.15 % 
-Dart                     12 mins             ████████░░░░░░░░░░░░░░░░░   30.84 % 
-Other                    11 mins             ███████░░░░░░░░░░░░░░░░░░   27.30 % 
-TypeScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
+Other                    18 mins             ███████░░░░░░░░░░░░░░░░░░   28.77 % 
+Text                     16 mins             ██████░░░░░░░░░░░░░░░░░░░   25.50 % 
+JSON                     14 mins             ██████░░░░░░░░░░░░░░░░░░░   22.80 % 
+Dart                     12 mins             █████░░░░░░░░░░░░░░░░░░░░   19.58 % 
+Bash                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
 
 🔥 Editors: 
-Claude Code              27 mins             █████████████████░░░░░░░░   67.28 % 
-VS Code                  12 mins             ████████░░░░░░░░░░░░░░░░░   30.84 % 
-Neovim                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.88 % 
+Claude Code              49 mins             ███████████████████░░░░░░   76.96 % 
+VS Code                  12 mins             █████░░░░░░░░░░░░░░░░░░░░   19.58 % 
+Neovim                   2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
 
 🐱‍💻 Projects: 
-meutrabalho-app          17 mins             ███████████░░░░░░░░░░░░░░   42.02 % 
-ana_base                 12 mins             ████████░░░░░░░░░░░░░░░░░   30.84 % 
-timesheets               8 mins              █████░░░░░░░░░░░░░░░░░░░░   21.09 % 
-samyr                    2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.05 % 
+reconhecimentofacialv2-ap21 mins             █████████░░░░░░░░░░░░░░░░   34.23 % 
+meutrabalho-app          17 mins             ███████░░░░░░░░░░░░░░░░░░   26.69 % 
+ana_base                 12 mins             █████░░░░░░░░░░░░░░░░░░░░   19.58 % 
+timesheets               8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.39 % 
+samyr                    2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
 
 💻 Operating System: 
-WSL                      28 mins             █████████████████░░░░░░░░   69.16 % 
-Windows                  12 mins             ████████░░░░░░░░░░░░░░░░░   30.84 % 
+WSL                      51 mins             ████████████████████░░░░░   80.42 % 
+Windows                  12 mins             █████░░░░░░░░░░░░░░░░░░░░   19.58 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 28 mins (69.16%)
+⏱ AI Coding Time: 51 mins (80.42%)
 
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+✍️ 23 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 297,015 Input Tokens, 69,023 Output Tokens
+🔤 949,078 Input Tokens, 110,097 Output Tokens
 
-💵 $6.44 Estimated AI Cost This Week
+💵 $15.52 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 5 AI Prompts
+🧠 3 AI Sessions, 14 AI Prompts
 
-Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Fable                    23 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📚 Verbose Prompter — average 2,370 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+🤖 AI-Driven — 100.0% of written lines came from AI
+📄 Detailed Prompter — average 1,492 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 11/12/2026 15:58:58 UTC
+ Last Updated on 12/12/2026 15:15:06 UTC
 <!--END_SECTION:waka-->
