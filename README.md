@@ -118,7 +118,7 @@ Windows                  12 mins             █████░░░░░░�
 ```text
 ⏱ AI Coding Time: 51 mins (80.42%)
 
-✍️ 23 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 23 lines written by AI, 5 lines written by hand (82.14% AI-written)
 
 🔤 949,078 Input Tokens, 110,097 Output Tokens
 
@@ -129,12 +129,12 @@ Windows                  12 mins             █████░░░░░░�
 Fable                    23 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
+🤖 AI-Driven — 82.14% of written lines came from AI
 📄 Detailed Prompter — average 1,492 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🚀 High AI Trust — 17.86% of changed lines were hand-edited
 ```
 
 
- Last Updated on 14/12/2026 15:07:28 UTC
+ Last Updated on 15/12/2026 19:56:53 UTC
 <!--END_SECTION:waka-->
