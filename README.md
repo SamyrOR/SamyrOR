@@ -82,41 +82,41 @@ or email me [✉️ saamyr@live.com](mailto:saamyr@live.com)
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C449%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C451%20hrs%2033%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-201%20hrs%2025%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-203%20hrs%206%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    18 mins             ███████░░░░░░░░░░░░░░░░░░   28.77 % 
-Text                     16 mins             ██████░░░░░░░░░░░░░░░░░░░   25.50 % 
-JSON                     14 mins             ██████░░░░░░░░░░░░░░░░░░░   22.80 % 
-Dart                     12 mins             █████░░░░░░░░░░░░░░░░░░░░   19.58 % 
-Bash                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+Other                    18 mins             ██████░░░░░░░░░░░░░░░░░░░   25.84 % 
+Text                     16 mins             ██████░░░░░░░░░░░░░░░░░░░   22.85 % 
+JSON                     14 mins             █████░░░░░░░░░░░░░░░░░░░░   20.43 % 
+Dart                     12 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.56 % 
+Markdown                 6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.03 % 
 
 🔥 Editors: 
-Claude Code              49 mins             ███████████████████░░░░░░   76.96 % 
-VS Code                  12 mins             █████░░░░░░░░░░░░░░░░░░░░   19.58 % 
-Neovim                   2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
+Claude Code              49 mins             █████████████████░░░░░░░░   68.99 % 
+VS Code                  19 mins             ███████░░░░░░░░░░░░░░░░░░   26.59 % 
+Neovim                   3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
 
 🐱‍💻 Projects: 
-reconhecimentofacialv2-ap21 mins             █████████░░░░░░░░░░░░░░░░   34.23 % 
-meutrabalho-app          17 mins             ███████░░░░░░░░░░░░░░░░░░   26.69 % 
-ana_base                 12 mins             █████░░░░░░░░░░░░░░░░░░░░   19.58 % 
-timesheets               8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.39 % 
-samyr                    2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
+reconhecimentofacialv2-ap21 mins             ████████░░░░░░░░░░░░░░░░░   30.68 % 
+ana_base                 19 mins             ███████░░░░░░░░░░░░░░░░░░   26.59 % 
+meutrabalho-app          17 mins             ██████░░░░░░░░░░░░░░░░░░░   23.92 % 
+timesheets               8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
+samyr                    2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.44 % 
 
 💻 Operating System: 
-WSL                      51 mins             ████████████████████░░░░░   80.42 % 
-Windows                  12 mins             █████░░░░░░░░░░░░░░░░░░░░   19.58 % 
+WSL                      52 mins             ██████████████████░░░░░░░   73.41 % 
+Windows                  19 mins             ███████░░░░░░░░░░░░░░░░░░   26.59 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 51 mins (80.42%)
+⏱ AI Coding Time: 51 mins (72.09%)
 
 ✍️ 23 lines written by AI, 5 lines written by hand (82.14% AI-written)
 
@@ -136,5 +136,5 @@ Fable                    23 lines            ███████████�
 ```
 
 
- Last Updated on 15/12/2026 19:56:53 UTC
+ Last Updated on 16/12/2026 12:00:12 UTC
 <!--END_SECTION:waka-->
