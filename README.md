@@ -82,59 +82,10 @@ or email me [✉️ saamyr@live.com](mailto:saamyr@live.com)
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C451%20hrs%2033%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C451%20hrs%2041%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-203%20hrs%206%20mins-blue?style=flat)
 
-📊 **This Week I Spent My Time On** 
 
-```text
-💬 Programming Languages: 
-Other                    18 mins             ██████░░░░░░░░░░░░░░░░░░░   25.84 % 
-Text                     16 mins             ██████░░░░░░░░░░░░░░░░░░░   22.85 % 
-JSON                     14 mins             █████░░░░░░░░░░░░░░░░░░░░   20.43 % 
-Dart                     12 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.56 % 
-Markdown                 6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.03 % 
-
-🔥 Editors: 
-Claude Code              49 mins             █████████████████░░░░░░░░   68.99 % 
-VS Code                  19 mins             ███████░░░░░░░░░░░░░░░░░░   26.59 % 
-Neovim                   3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
-
-🐱‍💻 Projects: 
-reconhecimentofacialv2-ap21 mins             ████████░░░░░░░░░░░░░░░░░   30.68 % 
-ana_base                 19 mins             ███████░░░░░░░░░░░░░░░░░░   26.59 % 
-meutrabalho-app          17 mins             ██████░░░░░░░░░░░░░░░░░░░   23.92 % 
-timesheets               8 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
-samyr                    2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.44 % 
-
-💻 Operating System: 
-WSL                      52 mins             ██████████████████░░░░░░░   73.41 % 
-Windows                  19 mins             ███████░░░░░░░░░░░░░░░░░░   26.59 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 51 mins (72.09%)
-
-✍️ 23 lines written by AI, 5 lines written by hand (82.14% AI-written)
-
-🔤 949,078 Input Tokens, 110,097 Output Tokens
-
-💵 $15.52 Estimated AI Cost This Week
-
-🧠 3 AI Sessions, 14 AI Prompts
-
-Fable                    23 lines            █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 82.14% of written lines came from AI
-📄 Detailed Prompter — average 1,492 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 17.86% of changed lines were hand-edited
-```
-
-
- Last Updated on 16/12/2026 12:00:12 UTC
+ Last Updated on 17/12/2026 06:48:58 UTC
 <!--END_SECTION:waka-->
