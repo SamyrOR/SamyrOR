@@ -86,6 +86,56 @@ or email me [✉️ saamyr@live.com](mailto:saamyr@live.com)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-203%20hrs%206%20mins-blue?style=flat)
 
+📊 **This Week I Spent My Time On** 
 
- Last Updated on 17/12/2026 06:48:58 UTC
+```text
+💬 Programming Languages: 
+Markdown                 2 hrs 30 mins       ███████████░░░░░░░░░░░░░░   45.85 % 
+Other                    1 hr 19 mins        ██████░░░░░░░░░░░░░░░░░░░   24.18 % 
+JSON                     38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
+Text                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
+JavaScript               13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
+
+🔥 Editors: 
+Claude Code              5 hrs               ███████████████████████░░   91.46 % 
+VS Code                  23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
+Neovim                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
+
+🐱‍💻 Projects: 
+reconhecimentofacialv2-ap2 hrs 38 mins       ████████████░░░░░░░░░░░░░   48.20 % 
+meutrabalho-app          1 hr 31 mins        ███████░░░░░░░░░░░░░░░░░░   27.78 % 
+ana_base                 23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
+timesheets               20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.34 % 
+MeuRH-frontend           16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.07 % 
+
+💻 Operating System: 
+WSL                      5 hrs 5 mins        ███████████████████████░░   92.94 % 
+Windows                  23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 5 hrs 4 mins (92.65%)
+
+✍️ 1,989 lines written by AI, 5 lines written by hand (99.75% AI-written)
+
+🔤 3,970,302 Input Tokens, 526,922 Output Tokens
+
+💵 $73.16 Estimated AI Cost This Week
+
+🧠 7 AI Sessions, 63 AI Prompts
+
+Fable                    1,989 lines         █████████████████████████   100.00 % 
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 99.75% of written lines came from AI
+📚 Verbose Prompter — average 2,180 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🚀 High AI Trust — 0.25% of changed lines were hand-edited
+```
+
+
+ Last Updated on 18/12/2026 06:05:34 UTC
 <!--END_SECTION:waka-->
