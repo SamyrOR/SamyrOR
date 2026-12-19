@@ -90,52 +90,52 @@ or email me [✉️ saamyr@live.com](mailto:saamyr@live.com)
 
 ```text
 💬 Programming Languages: 
-Markdown                 2 hrs 30 mins       ███████████░░░░░░░░░░░░░░   45.85 % 
-Other                    1 hr 19 mins        ██████░░░░░░░░░░░░░░░░░░░   24.18 % 
-JSON                     38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
-Text                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
-JavaScript               13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
+Markdown                 1 hr 18 mins        ████████████░░░░░░░░░░░░░   47.76 % 
+JSON                     38 mins             ██████░░░░░░░░░░░░░░░░░░░   23.30 % 
+Other                    17 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.96 % 
+JavaScript               13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
+PHP                      9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
 
 🔥 Editors: 
-Claude Code              5 hrs               ███████████████████████░░   91.46 % 
-VS Code                  23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
-Neovim                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
+Claude Code              2 hrs 30 mins       ███████████████████████░░   91.88 % 
+VS Code                  10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
+Neovim                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
 
 🐱‍💻 Projects: 
-reconhecimentofacialv2-ap2 hrs 38 mins       ████████████░░░░░░░░░░░░░   48.20 % 
-meutrabalho-app          1 hr 31 mins        ███████░░░░░░░░░░░░░░░░░░   27.78 % 
-ana_base                 23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
-timesheets               20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.34 % 
-MeuRH-frontend           16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.07 % 
+reconhecimentofacialv2-ap1 hr 52 mins        █████████████████░░░░░░░░   69.02 % 
+MeuRH-frontend           16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
+MeuRH-backend            11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.78 % 
+ana_base                 10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
+timesheets               8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
 
 💻 Operating System: 
-WSL                      5 hrs 5 mins        ███████████████████████░░   92.94 % 
-Windows                  23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
+WSL                      2 hrs 32 mins       ███████████████████████░░   93.47 % 
+Windows                  10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 4 mins (92.65%)
+⏱ AI Coding Time: 2 hrs 31 mins (92.89%)
 
-✍️ 1,989 lines written by AI, 5 lines written by hand (99.75% AI-written)
+✍️ 1,969 lines written by AI, 5 lines written by hand (99.75% AI-written)
 
-🔤 3,970,302 Input Tokens, 526,922 Output Tokens
+🔤 2,041,692 Input Tokens, 285,208 Output Tokens
 
-💵 $73.16 Estimated AI Cost This Week
+💵 $37.79 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 63 AI Prompts
+🧠 4 AI Sessions, 35 AI Prompts
 
-Fable                    1,989 lines         █████████████████████████   100.00 % 
+Fable                    1,969 lines         █████████████████████████   100.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.75% of written lines came from AI
-📚 Verbose Prompter — average 2,180 characters per prompt
+📚 Verbose Prompter — average 2,403 characters per prompt
 🔁 Iterative Prompter — average 9 prompts per session
 🚀 High AI Trust — 0.25% of changed lines were hand-edited
 ```
 
 
- Last Updated on 18/12/2026 06:05:34 UTC
+ Last Updated on 19/12/2026 05:52:22 UTC
 <!--END_SECTION:waka-->
