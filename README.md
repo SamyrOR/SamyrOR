@@ -90,52 +90,54 @@ or email me [✉️ saamyr@live.com](mailto:saamyr@live.com)
 
 ```text
 💬 Programming Languages: 
-Markdown                 1 hr 18 mins        █████████████████░░░░░░░░   69.04 % 
-JavaScript               13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
-PHP                      9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 % 
-Other                    6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.11 % 
-TypeScript               3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.22 % 
+Other                    1 hr 1 min          ███████░░░░░░░░░░░░░░░░░░   26.83 % 
+Markdown                 44 mins             █████░░░░░░░░░░░░░░░░░░░░   19.50 % 
+YAML                     31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.78 % 
+Dart                     31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
+Text                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.34 % 
 
 🔥 Editors: 
-Claude Code              1 hr 40 mins        ██████████████████████░░░   89.09 % 
-VS Code                  11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
-Neovim                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
+Claude Code              2 hrs 15 mins       ███████████████░░░░░░░░░░   58.96 % 
+VS Code                  1 hr 19 mins        █████████░░░░░░░░░░░░░░░░   34.55 % 
+Neovim                   14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.49 % 
 
 🐱‍💻 Projects: 
-reconhecimentofacialv2-ap1 hr 7 mins         ███████████████░░░░░░░░░░   59.60 % 
-MeuRH-frontend           16 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.75 % 
-ana_base                 11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
-MeuRH-backend            11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.80 % 
-timesheets               4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.40 % 
+ana_base                 2 hrs 15 mins       ███████████████░░░░░░░░░░   58.82 % 
+ponto_compartilhado_app  58 mins             ██████░░░░░░░░░░░░░░░░░░░   25.59 % 
+meutrabalho-app          19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.25 % 
+samyr                    13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.82 % 
+meurh-react-spike        1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
 
 💻 Operating System: 
-WSL                      1 hr 41 mins        ██████████████████████░░░   89.93 % 
-Windows                  11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.07 % 
+WSL                      1 hr 34 mins        ██████████░░░░░░░░░░░░░░░   41.08 % 
+Windows                  1 hr 8 mins         ███████░░░░░░░░░░░░░░░░░░   29.62 % 
+Mac                      1 hr 7 mins         ███████░░░░░░░░░░░░░░░░░░   29.30 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 40 mins (89.09%)
+⏱ AI Coding Time: 2 hrs 53 mins (75.37%)
 
-✍️ 1,946 lines written by AI, 5 lines written by hand (99.74% AI-written)
+✍️ 3,578 lines written by AI, 15 lines written by hand (99.58% AI-written)
 
-🔤 1,218,529 Input Tokens, 230,889 Output Tokens
+🔤 2,556,799 Input Tokens, 433,275 Output Tokens
 
-💵 $26.04 Estimated AI Cost This Week
+💵 $43.94 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 21 AI Prompts
+🧠 5 AI Sessions, 23 AI Prompts
 
-Fable                    1,946 lines         █████████████████████████   100.00 % 
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Fable                    3,581 lines         █████████████████████████   98.27 % 
+Opus                     63 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.74% of written lines came from AI
-📚 Verbose Prompter — average 3,553 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 0.31% of changed lines were hand-edited
+🤖 AI-Driven — 99.58% of written lines came from AI
+📚 Verbose Prompter — average 3,180 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 0.55% of changed lines were hand-edited
 ```
 
 
- Last Updated on 21/12/2026 06:43:09 UTC
+ Last Updated on 22/12/2026 07:14:10 UTC
 <!--END_SECTION:waka-->
