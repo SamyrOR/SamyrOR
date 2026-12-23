@@ -82,62 +82,10 @@ or email me [✉️ saamyr@live.com](mailto:saamyr@live.com)
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C451%20hrs%2041%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C454%20hrs%2022%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-203%20hrs%206%20mins-blue?style=flat)
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-Other                    1 hr 1 min          ███████░░░░░░░░░░░░░░░░░░   26.83 % 
-Markdown                 44 mins             █████░░░░░░░░░░░░░░░░░░░░   19.50 % 
-YAML                     31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.78 % 
-Dart                     31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.55 % 
-Text                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.34 % 
-
-🔥 Editors: 
-Claude Code              2 hrs 15 mins       ███████████████░░░░░░░░░░   58.96 % 
-VS Code                  1 hr 19 mins        █████████░░░░░░░░░░░░░░░░   34.55 % 
-Neovim                   14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.49 % 
-
-🐱‍💻 Projects: 
-ana_base                 2 hrs 15 mins       ███████████████░░░░░░░░░░   58.82 % 
-ponto_compartilhado_app  58 mins             ██████░░░░░░░░░░░░░░░░░░░   25.59 % 
-meutrabalho-app          19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.25 % 
-samyr                    13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.82 % 
-meurh-react-spike        1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
-
-💻 Operating System: 
-WSL                      1 hr 34 mins        ██████████░░░░░░░░░░░░░░░   41.08 % 
-Windows                  1 hr 8 mins         ███████░░░░░░░░░░░░░░░░░░   29.62 % 
-Mac                      1 hr 7 mins         ███████░░░░░░░░░░░░░░░░░░   29.30 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 2 hrs 53 mins (75.37%)
-
-✍️ 3,578 lines written by AI, 15 lines written by hand (99.58% AI-written)
-
-🔤 2,556,799 Input Tokens, 433,275 Output Tokens
-
-💵 $43.94 Estimated AI Cost This Week
-
-🧠 5 AI Sessions, 23 AI Prompts
-
-Fable                    3,581 lines         █████████████████████████   98.27 % 
-Opus                     63 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
-Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 99.58% of written lines came from AI
-📚 Verbose Prompter — average 3,180 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 0.55% of changed lines were hand-edited
-```
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-206%20hrs-blue?style=flat)
 
 
- Last Updated on 22/12/2026 07:14:10 UTC
+ Last Updated on 23/12/2026 06:48:41 UTC
 <!--END_SECTION:waka-->
