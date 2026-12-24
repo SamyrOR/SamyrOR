@@ -82,10 +82,64 @@ or email me [✉️ saamyr@live.com](mailto:saamyr@live.com)
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C454%20hrs%2022%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C455%20hrs%2038%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-206%20hrs-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-207%20hrs%2012%20mins-blue?style=flat)
+
+📊 **This Week I Spent My Time On** 
+
+```text
+💬 Programming Languages: 
+Markdown                 2 hrs 26 mins       █████░░░░░░░░░░░░░░░░░░░░   20.79 % 
+Dart                     2 hrs 21 mins       █████░░░░░░░░░░░░░░░░░░░░   20.08 % 
+Other                    2 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   19.38 % 
+YAML                     1 hr 48 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.34 % 
+TypeScript               35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.03 % 
+
+🔥 Editors: 
+Claude Code              8 hrs 9 mins        █████████████████░░░░░░░░   69.40 % 
+VS Code                  1 hr 52 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
+Neovim                   1 hr 35 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.56 % 
+Antigravity              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
+
+🐱‍💻 Projects: 
+ana_base                 5 hrs 2 mins        ███████████░░░░░░░░░░░░░░   42.79 % 
+ponto_compartilhado_app  2 hrs 7 mins        █████░░░░░░░░░░░░░░░░░░░░   18.06 % 
+MeuTrabalho-backend      1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.45 % 
+meutrabalho-app          1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.25 % 
+samyr                    1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   08.61 % 
+
+💻 Operating System: 
+WSL                      6 hrs 41 mins       ██████████████░░░░░░░░░░░   56.91 % 
+Windows                  3 hrs 55 mins       ████████░░░░░░░░░░░░░░░░░   33.39 % 
+Mac                      1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.70 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 10 hrs 46 mins (91.53%)
+
+✍️ 7,795 lines written by AI, 15 lines written by hand (99.81% AI-written)
+
+🔤 7,596,462 Input Tokens, 1,735,677 Output Tokens
+
+💵 $167.52 Estimated AI Cost This Week
+
+🧠 23 AI Sessions, 95 AI Prompts
+
+Fable                    7,206 lines         ██████████████████████░░░   89.33 % 
+Opus                     861 lines           ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 99.81% of written lines came from AI
+📚 Verbose Prompter — average 3,191 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 0.47% of changed lines were hand-edited
+```
 
 
- Last Updated on 23/12/2026 06:48:41 UTC
+ Last Updated on 24/12/2026 06:57:10 UTC
 <!--END_SECTION:waka-->
