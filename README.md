@@ -82,64 +82,64 @@ or email me [✉️ saamyr@live.com](mailto:saamyr@live.com)
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C455%20hrs%2038%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C457%20hrs%2022%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-207%20hrs%2012%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-209%20hrs%2037%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Markdown                 2 hrs 26 mins       █████░░░░░░░░░░░░░░░░░░░░   20.79 % 
-Dart                     2 hrs 21 mins       █████░░░░░░░░░░░░░░░░░░░░   20.08 % 
-Other                    2 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   19.38 % 
-YAML                     1 hr 48 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.34 % 
-TypeScript               35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.03 % 
+Markdown                 2 hrs 25 mins       █████░░░░░░░░░░░░░░░░░░░░   21.94 % 
+Other                    2 hrs 1 min         █████░░░░░░░░░░░░░░░░░░░░   18.32 % 
+Dart                     1 hr 55 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.50 % 
+YAML                     1 hr 48 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.36 % 
+TypeScript               35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
 
 🔥 Editors: 
-Claude Code              8 hrs 9 mins        █████████████████░░░░░░░░   69.40 % 
-VS Code                  1 hr 52 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
-Neovim                   1 hr 35 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.56 % 
-Antigravity              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
+Claude Code              7 hrs 53 mins       ██████████████████░░░░░░░   71.53 % 
+Neovim                   1 hr 35 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.47 % 
+VS Code                  1 hr 24 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.76 % 
+Antigravity              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
 
 🐱‍💻 Projects: 
-ana_base                 5 hrs 2 mins        ███████████░░░░░░░░░░░░░░   42.79 % 
-ponto_compartilhado_app  2 hrs 7 mins        █████░░░░░░░░░░░░░░░░░░░░   18.06 % 
-MeuTrabalho-backend      1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.45 % 
-meutrabalho-app          1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.25 % 
-samyr                    1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   08.61 % 
+ana_base                 4 hrs 34 mins       ██████████░░░░░░░░░░░░░░░   41.48 % 
+ponto_compartilhado_app  2 hrs 7 mins        █████░░░░░░░░░░░░░░░░░░░░   19.27 % 
+MeuTrabalho-backend      1 hr 6 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
+samyr                    1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   09.14 % 
+meutrabalho-app          52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
 
 💻 Operating System: 
-WSL                      6 hrs 41 mins       ██████████████░░░░░░░░░░░   56.91 % 
-Windows                  3 hrs 55 mins       ████████░░░░░░░░░░░░░░░░░   33.39 % 
-Mac                      1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.70 % 
+WSL                      6 hrs 24 mins       ███████████████░░░░░░░░░░   58.19 % 
+Windows                  3 hrs 28 mins       ████████░░░░░░░░░░░░░░░░░   31.46 % 
+Mac                      1 hr 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.35 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 46 mins (91.53%)
+⏱ AI Coding Time: 10 hrs 1 min (90.96%)
 
-✍️ 7,795 lines written by AI, 15 lines written by hand (99.81% AI-written)
+✍️ 6,938 lines written by AI, 15 lines written by hand (99.78% AI-written)
 
-🔤 7,596,462 Input Tokens, 1,735,677 Output Tokens
+🔤 6,609,445 Input Tokens, 1,571,087 Output Tokens
 
-💵 $167.52 Estimated AI Cost This Week
+💵 $147.43 Estimated AI Cost This Week
 
-🧠 23 AI Sessions, 95 AI Prompts
+🧠 19 AI Sessions, 79 AI Prompts
 
-Fable                    7,206 lines         ██████████████████████░░░   89.33 % 
-Opus                     861 lines           ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
+Fable                    6,298 lines         ██████████████████████░░░   87.97 % 
+Opus                     861 lines           ███░░░░░░░░░░░░░░░░░░░░░░   12.03 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.81% of written lines came from AI
-📚 Verbose Prompter — average 3,191 characters per prompt
+🤖 AI-Driven — 99.78% of written lines came from AI
+📚 Verbose Prompter — average 3,689 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.47% of changed lines were hand-edited
+🚀 High AI Trust — 0.53% of changed lines were hand-edited
 ```
 
 
- Last Updated on 24/12/2026 06:57:10 UTC
+ Last Updated on 25/12/2026 07:17:17 UTC
 <!--END_SECTION:waka-->
