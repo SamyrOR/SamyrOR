@@ -82,60 +82,60 @@ or email me [✉️ saamyr@live.com](mailto:saamyr@live.com)
 ---
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C460%20hrs%2056%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C461%20hrs%209%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-213%20hrs%2014%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-213%20hrs%2050%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                    2 hrs 13 mins       ███████░░░░░░░░░░░░░░░░░░   29.74 % 
-Markdown                 1 hr 28 mins        █████░░░░░░░░░░░░░░░░░░░░   19.78 % 
-INI                      1 hr 17 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.25 % 
-Text                     1 hr                ███░░░░░░░░░░░░░░░░░░░░░░   13.37 % 
-Bash                     47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
+Other                    1 hr 35 mins        ██████░░░░░░░░░░░░░░░░░░░   23.98 % 
+Markdown                 1 hr 28 mins        ██████░░░░░░░░░░░░░░░░░░░   22.19 % 
+INI                      1 hr 17 mins        █████░░░░░░░░░░░░░░░░░░░░   19.53 % 
+Bash                     47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.92 % 
+Text                     46 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.83 % 
 
 🔥 Editors: 
-Claude Code              5 hrs 1 min         █████████████████░░░░░░░░   67.07 % 
-Neovim                   2 hrs 24 mins       ████████░░░░░░░░░░░░░░░░░   32.19 % 
-Antigravity              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
+Claude Code              4 hrs 47 mins       ██████████████████░░░░░░░   72.42 % 
+Neovim                   1 hr 46 mins        ███████░░░░░░░░░░░░░░░░░░   26.75 % 
+Antigravity              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.83 % 
 
 🐱‍💻 Projects: 
-ponto_compartilhado_app  3 hrs 10 mins       ███████████░░░░░░░░░░░░░░   42.35 % 
-samyr                    1 hr 43 mins        ██████░░░░░░░░░░░░░░░░░░░   23.15 % 
-money-bag                38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.56 % 
-MeuTrabalho-frontend     30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.69 % 
-MeuRH-frontend           21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
+ponto_compartilhado_app  2 hrs 57 mins       ███████████░░░░░░░░░░░░░░   44.63 % 
+samyr                    1 hr 43 mins        ███████░░░░░░░░░░░░░░░░░░   26.20 % 
+MeuTrabalho-frontend     30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.57 % 
+MeuRH-frontend           21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.39 % 
+MeuTrabalho-backend      16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 % 
 
 💻 Operating System: 
-WSL                      7 hrs 29 mins       █████████████████████████   100.00 % 
+WSL                      6 hrs 36 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 28 mins (99.86%)
+⏱ AI Coding Time: 6 hrs 36 mins (99.84%)
 
-✍️ 786 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 767 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 3,502,137 Input Tokens, 1,038,169 Output Tokens
+🔤 2,931,381 Input Tokens, 943,640 Output Tokens
 
-💵 $96.47 Estimated AI Cost This Week
+💵 $88.30 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 61 AI Prompts
+🧠 11 AI Sessions, 55 AI Prompts
 
-Fable                    745 lines           ████████████████████████░   94.78 % 
-Opus                     41 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   05.22 % 
+Fable                    745 lines           ████████████████████████░   97.13 % 
+Opus                     22 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   02.87 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 5,554 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📚 Verbose Prompter — average 6,149 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 31/12/2026 07:36:26 UTC
+ Last Updated on 01/01/2027 07:48:38 UTC
 <!--END_SECTION:waka-->
